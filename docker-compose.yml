@@ -1,0 +1,10 @@
+version: '3.8'
+
+services:
+  ssh-server:
+    build: .
+    container_name: matrix
+    hostname: matrix
+    ports:
+      - "2222:22"
+    restart: unless-stopped
